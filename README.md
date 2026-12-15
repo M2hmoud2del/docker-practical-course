@@ -17,7 +17,7 @@ The course covers:
 
 **Instructor:** Tresmerge  
 **Platform:** YouTube  
-**Course:** [Docker Practical Course in Arabic]([PLAYLIST_UR](https://www.youtube.com/playlist?list=PLzNfs-3kBUJnY7Cy1XovLaAkgfjim05RR)L)
+**Course:** [Docker Practical Course in Arabic](https://www.youtube.com/playlist?list=PLzNfs-3kBUJnY7Cy1XovLaAkgfjim05RR)
 
 ---
 
