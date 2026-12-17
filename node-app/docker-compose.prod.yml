@@ -1,0 +1,5 @@
+services:
+  node-app:
+    container_name: node-app-container
+    build: .
+    

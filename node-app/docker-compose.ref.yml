@@ -3,9 +3,9 @@ services:
     container_name: node-app-container
     build: .
     ports:
-      - "3000:3000"
+      - "4000:4000"
     volumes:
       - ./src:/app/src:ro,Z
-    environment:
+    env_file:
       - ./.env
     
