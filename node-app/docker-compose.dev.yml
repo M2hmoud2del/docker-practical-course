@@ -4,6 +4,11 @@ services:
     build: 
       context: .
       args:
-        - ENV=dev
+        - ENV=development
+    command: npm run dev
+    volumes:
+      - ./src:/app/src:ro,Z
+    environment:
+      - NODE_ENV=development
     
     

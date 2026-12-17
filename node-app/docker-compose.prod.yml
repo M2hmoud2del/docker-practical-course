@@ -2,4 +2,6 @@ services:
   node-app:
     container_name: node-app-container
     build: .
-    
+    command: npm start
+    environment:
+      - NODE_ENV=production

@@ -4,13 +4,15 @@ WORKDIR /app
 
 COPY package.json .
 
-ARG ENV=prod
+ARG ENV=production
 
-RUN if [ '$ENV' = 'dev' ]; then\
- npm install;\
- else \
- npm install --omit=dev;
+RUN if [ "$ENV" = "development" ]; \
+    then npm install;\
+    else npm install --omit=dev; \
+    fi
 
 COPY . .
 
 EXPOSE 4000
+
+CMD ["npm", "start"]
