@@ -1,6 +1,7 @@
 services:
   node-app:
     container_name: node-app-container
+    image: node-app:production
     build: .
     command: npm start
     environment:
